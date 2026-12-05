@@ -24,9 +24,15 @@ This project applies **Linear Programming (LP)** to poultry production planning.
 
 Minimize the total number of birds used.
 
-\[
+$$
 \text{Minimize } Z = \sum_{j=1}^{5} x_j
-\]
+$$
+
+**Subject to:**
+
+- Minimum portion production requirements
+- Bird availability constraints
+- Non-negativity constraints
 
 **Subject to:**
 
